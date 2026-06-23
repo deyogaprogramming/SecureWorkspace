@@ -1,0 +1,8 @@
+{
+  "name": "Otomatisasi Google Workspace",
+  "description": "Platform otomatisasi alur kerja Google Workspace real-time dilengkapi dasbor analitik visual, manajemen peran pengguna (RBAC), enkripsi data, dan notifikasi instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
